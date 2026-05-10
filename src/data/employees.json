@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rakshitha",
+    "employeeId": "EMP101",
+    "attendance": "Absent",
+    "leaveBalance": 12,
+    "role": "employee"
+  },
+  {
+    "id": 2,
+    "name": "Arun",
+    "employeeId": "EMP102",
+    "attendance": "Present",
+    "leaveBalance": 10,
+    "role": "employee"
+  },
+  {
+    "id": 3,
+    "name": "Manager",
+    "employeeId": "MGR001",
+    "attendance": "Present",
+    "leaveBalance": 30,
+    "role": "manager"
+  }
+]
